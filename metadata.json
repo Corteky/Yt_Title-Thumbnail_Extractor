@@ -1,0 +1,5 @@
+{
+  "name": "YouTube Title & Thumbnail Extractor",
+  "description": "Extracts the original untranslated title and 480x360 thumbnail from any YouTube URL using Gemini AI.",
+  "requestFramePermissions": []
+}
